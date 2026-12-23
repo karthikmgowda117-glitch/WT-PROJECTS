@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Course Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-center">
+    <section class="form-box">
+      <!-- Form View -->
+      <div id="formView">
+        <header class="box-header">
+          <h1>Engineering Course Registration</h1>
+          <p>Fill in your details and select your courses below to complete registration.</p>
+        </header>
+
+        <div id="statusBanner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+        <form id="registrationForm" novalidate>
+          <div class="field">
+            <label for="fullName">Full Name <span class="req">*</span></label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="e.g., Karthik M Gowda"
+              autocomplete="name"
+              required
+            />
+            <small class="error-msg" id="err-fullName"></small>
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="name@example.com"
+                autocomplete="email"
+                required
+              />
+              <small class="error-msg" id="err-email"></small>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone Number <span class="req">*</span></label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="10-digit mobile number"
+                maxlength="13"
+                autocomplete="tel"
+                required
+              />
+              <small class="error-msg" id="err-phone"></small>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="usn">USN / Roll Number <span class="req">*</span></label>
+              <input
+                type="text"
+                id="usn"
+                name="usn"
+                placeholder="e.g., 1BI24CS042"
+                autocomplete="off"
+                required
+              />
+              <small class="error-msg" id="err-usn"></small>
+            </div>
+
+            <div class="field">
+              <label for="semester">Semester <span class="req">*</span></label>
+              <select id="semester" name="semester" required>
+                <option value="">-- Select Semester --</option>
+                <option value="1st Semester">1st Semester</option>
+                <option value="2nd Semester">2nd Semester</option>
+                <option value="3rd Semester">3rd Semester</option>
+                <option value="4th Semester">4th Semester</option>
+                <option value="5th Semester">5th Semester</option>
+                <option value="6th Semester">6th Semester</option>
+                <option value="7th Semester">7th Semester</option>
+                <option value="8th Semester">8th Semester</option>
+              </select>
+              <small class="error-msg" id="err-semester"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="branch">Engineering Branch <span class="req">*</span></label>
+            <select id="branch" name="branch" required>
+              <option value="">-- Select Branch --</option>
+              <option value="Computer Science & Engineering (CSE)">
+                Computer Science &amp; Engineering (CSE)
+              </option>
+              <option value="Artificial Intelligence & Machine Learning (AIML)">
+                Artificial Intelligence &amp; Machine Learning (AIML)
+              </option>
+              <option value="Information Science & Engineering (ISE)">
+                Information Science &amp; Engineering (ISE)
+              </option>
+              <option value="Electronics & Communication Engineering (ECE)">
+                Electronics &amp; Communication Engineering (ECE)
+              </option>
+              <option value="Electrical & Electronics Engineering (EEE)">
+                Electrical &amp; Electronics Engineering (EEE)
+              </option>
+              <option value="Mechanical Engineering (ME)">Mechanical Engineering (ME)</option>
+              <option value="Civil Engineering (CE)">Civil Engineering (CE)</option>
+            </select>
+            <small class="error-msg" id="err-branch"></small>
+          </div>
+
+          <div class="field">
+            <div class="courses-label-row">
+              <label>Select Courses (Multiple Allowed) <span class="req">*</span></label>
+              <span class="selected-meta" id="selectedSummary">0 selected · 0 credits</span>
+            </div>
+            <div id="courseList" class="courses-grid"></div>
+            <small class="error-msg" id="err-courses"></small>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" id="clearBtn" class="btn btn-clear">Clear</button>
+            <button type="submit" id="registerBtn" class="btn btn-register">Register</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Receipt View Inside the Same Single Box -->
+      <div id="receiptView" class="hidden" aria-live="polite">
+        <header class="box-header">
+          <span class="success-badge">Registration Confirmed</span>
+          <h1>Registration Receipt</h1>
+          <p>
+            Reference ID: <strong id="receiptId"></strong> ·
+            <span id="receiptDate"></span>
+          </p>
+        </header>
+
+        <div id="receiptStudentInfo" class="receipt-grid"></div>
+
+        <table class="receipt-table">
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Course Name</th>
+              <th>Credits</th>
+            </tr>
+          </thead>
+          <tbody id="receiptCoursesBody"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2" class="total-label">Total Credits</td>
+              <td id="receiptTotalCredits">0</td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <div class="btn-row">
+          <button type="button" id="printReceiptBtn" class="btn btn-clear">Print Receipt</button>
+          <button type="button" id="newRegBtn" class="btn btn-register">Register Another</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Raw uploaded source files (cropped/built assets are inside resume/)
+WhatsApp Image 2026-12-23 at 18.50.57.jpeg
+Resume_Template__5_ (2).pdf
+
+# OS / Deployment artifacts
+.DS_Store
+Thumbs.db
+.vercel/
+node_modules/

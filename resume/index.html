@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthik M Gowda — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-mark">Karthik M Gowda</a>
+      <nav class="quick-nav" aria-label="Resume sections">
+        <a href="#profile">Profile</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+      </nav>
+      <button type="button" class="print-btn" id="printBtn" title="Print or Save as PDF">
+        Save PDF
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="page-wrapper">
+    <article class="resume-sheet">
+      <!-- Header with Photo in Top-Left Corner -->
+      <section class="hero-header">
+        <div class="photo-frame animate-in" style="--delay: 0.05s">
+          <img
+            src="./assets/profile.jpg"
+            alt="Karthik M Gowda"
+            class="profile-photo"
+          />
+        </div>
+
+        <div class="hero-info">
+          <h1 class="hero-name animate-in" style="--delay: 0.12s">Karthik M Gowda</h1>
+          <p class="hero-subtitle animate-in" style="--delay: 0.18s">
+            B.E. Computer Science &amp; Engineering · Autonomous AI Agents &amp; Frontend Development
+          </p>
+
+          <div class="contact-list animate-in" style="--delay: 0.24s">
+            <a href="mailto:karthikmgowda117@gmail.com" class="contact-item">
+              <span>Email:</span> karthikmgowda117@gmail.com
+            </a>
+            <a href="tel:+919945654067" class="contact-item">
+              <span>Phone:</span> +91 9945654067
+            </a>
+            <a
+              href="https://www.linkedin.com/in/karthik-m-gowda-29519037a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span>LinkedIn:</span> karthik-m-gowda-29519037a
+            </a>
+            <a
+              href="https://github.com/karthikmgowda117"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span>GitHub:</span> karthikmgowda117
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile -->
+      <section id="profile" class="resume-section reveal">
+        <h2>Profile</h2>
+        <p class="profile-text">
+          Computer Science Engineering student specializing in autonomous AI agents and modern
+          frontend development. Experienced in orchestrating multi-agent systems and architecting
+          high-fidelity, responsive applications. Passionate about participating in competitive
+          hackathons and engineering technical solutions that bridge complex backend logic with
+          fluid user interfaces.
+        </p>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="resume-section reveal">
+        <h2>Education</h2>
+        <div class="entry-list">
+          <div class="entry-row">
+            <div>
+              <h3>Bangalore Institute of Technology</h3>
+              <p class="entry-sub">B.E (CSE) — CGPA: 8.22</p>
+            </div>
+            <span class="entry-date">2024–2028</span>
+          </div>
+
+          <div class="entry-row">
+            <div>
+              <h3>Alvas Education Foundation, Mangaluru</h3>
+              <p class="entry-sub">X - 92.6%, XII - 95%</p>
+            </div>
+            <span class="entry-date">2019–2024</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="resume-section reveal">
+        <h2>Projects</h2>
+
+        <div class="project-list">
+          <div class="project-item">
+            <h3>Fasal Nerve (Krishi-Nerve) <span>| WhatsApp AI Agent</span></h3>
+            <ul>
+              <li>
+                Developed an autonomous agricultural intelligence system acting as a WhatsApp AI
+                assistant for farmers.
+              </li>
+              <li>
+                Engineered capabilities for image-based crop disease diagnosis and automated
+                voice-based advisories.
+              </li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <h3>Artha <span>| Automated Trading Platform</span></h3>
+            <ul>
+              <li>
+                Developed an automated algorithmic trading platform for real-time market analysis
+                and trade execution.
+              </li>
+              <li>
+                Engineered a responsive dashboard to visualize financial data, portfolio
+                performance, and trading signals.
+              </li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <h3>Aegis AI <span>| Autonomous Security Operations Platform</span></h3>
+            <ul>
+              <li>
+                <strong>Hierarchical Autonomous Defense:</strong> Deploys specialized edge
+                monitoring agents and a central Analyst Agent to continuously detect, correlate,
+                and investigate complex system threats and anomalies in real time.
+              </li>
+              <li>
+                <strong>Resilient and Safe Execution:</strong> Combines an automated self-healing
+                architecture (hot-standby agent failover) with a dedicated Caution Agent and
+                human-in-the-loop gating to safely isolate risks without causing operational
+                disruptions.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills" class="resume-section reveal">
+        <h2>Technical Skills</h2>
+        <ul class="skills-list">
+          <li><strong>Languages:</strong> Python, C, Java, SQL</li>
+          <li><strong>Frameworks &amp; Tools:</strong> React, Framer Motion, MySQL, Git/GitHub</li>
+          <li><strong>Platforms:</strong> VS Code, Jupyter Notebook, Ubuntu</li>
+          <li><strong>Soft Skills:</strong> Team Management, High-Impact Presentations, Good communication</li>
+        </ul>
+      </section>
+
+      <!-- Achievements and Certifications -->
+      <section id="achievements" class="resume-section reveal">
+        <h2>Achievements and Certifications</h2>
+        <ul class="achievements-list">
+          <li>
+            <strong>2nd Place Runner-Up GenAI Forge Hackathon 2026 (Bangalore):</strong> Built and
+            pitched ResearchPilot AI, a hierarchical multi-agent research orchestration platform,
+            with Team SCOUTS to secure a podium finish and cash prize — <em>Feb 2026</em>
+          </li>
+          <li>
+            <strong>Consolation Prize Krishimanthan Hackathon 2026:</strong> Developed Fasal Nerve,
+            an AI-driven agricultural advisory tool integrating satellite NDVI imagery and
+            speech-based diagnosis — <em>March 2026</em>
+          </li>
+          <li>
+            <strong>Finalist Fidelity India Hackathon 2026:</strong> Cleared multi-stage
+            competitive shortlists to advance directly to the grand finale — <em>May 2026</em>
+          </li>
+          <li>
+            <strong>Head Sub-Core, Manthan, Bangalore Institute of Technology:</strong> Led event
+            operations and cross-team logistics across student committees, driving seamless
+            on-ground execution for the college’s flagship annual fest.
+          </li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
